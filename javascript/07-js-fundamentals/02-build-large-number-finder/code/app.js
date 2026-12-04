@@ -3,7 +3,6 @@ function largestOfAll(array) {
 
   for (let subArray of array) {
     let bigNumber = subArray[0];
-    console.log(bigNumber);
 
     for (let element of subArray) {
       if (element >= bigNumber) {
