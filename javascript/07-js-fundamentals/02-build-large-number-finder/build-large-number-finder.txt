@@ -1,0 +1,13 @@
+Build The Largest Number Finder
+-------------------------------
+- In this lab
+    - You will build a function that returns an array 
+        - Consisting of the largest number from each provided sub-array
+
+
+- User Stories:
+    - You should create a function "largestOfAll" that 
+        - Takes an array of arrays as an argument
+
+    - The function should return an array 
+        - Containing the largest number from each sub-array
