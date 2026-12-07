@@ -1,0 +1,39 @@
+Build A Pyramid Generator
+-------------------------
+- Fulfill the user stories below 
+    - Get all the tests to pass to complete the lab
+
+
+User Stories:
+- You should have a function named "pyramid" that takes three arguments
+
+
+- The first argument should be a string 
+    - Representing the pattern character to repeat in your pyramid
+
+
+- The second argument should be an integer 
+    - Representing the number of rows in the pyramid
+
+
+- The third argument should be a Boolean value
+
+
+- The pyramid function should return a string
+    - In which the pattern character is repeated 
+        - Arranged to form a pyramid having the vertex facing upwards 
+        - When the third argument is "false"
+
+- When the third argument is "true" the pyramid should have the vertex facing downward
+
+
+- The vertex row should have a single pattern character
+    - Each other row should have two pattern characters more than the previous one
+
+
+- Each row should start with a number of spaces sufficient 
+    - To put the center character of each row in the same column 
+    - There should not be any spaces at the end of each row
+
+
+- The pyramid should start and end with a newline character
