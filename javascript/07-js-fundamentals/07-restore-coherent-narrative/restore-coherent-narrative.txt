@@ -1,0 +1,7 @@
+Restore A Coherent Narrative From An Array Of Story Fragments
+-------------------------------------------------------------
+- In this lab
+    - You will restore a coherent narrative from a corrupted array of story fragments
+
+
+- User Stories:
