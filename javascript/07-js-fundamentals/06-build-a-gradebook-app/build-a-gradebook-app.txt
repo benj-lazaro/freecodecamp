@@ -1,0 +1,38 @@
+Build A Gradebook App
+---------------------
+- Fulfill the user stories below
+    - Get all the tests to pass to complete the lab
+
+
+- User Stories:
+    - You should have a function named "getAverage" that 
+        - Takes an array of test scores as a parameter 
+        - Returns the average score
+
+    - You should have a function named "getGrade" that 
+        - Takes a student score as a parameter 
+        - Returns a string representing a letter grade based on the score
+
+    - You should have a function named "hasPassingGrade" that 
+        - Takes a score as a parameter 
+        - Returns either true or false depending on if the score corresponds to a passing grade
+
+    - The "hasPassingGrade" function should 
+        - Use the "getGrade" function to get the letter grade
+            - Use it to determine if the grade is passing
+            - A passing grade is anything different from "F"
+
+    - You should have a function named "studentMsg" that 
+        - Takes an array of scores and a student score as the parameters
+
+        - The function should return a string with the format:
+
+            "Class average: average-goes-here. Your grade: grade-goes-here. You passed the course."
+
+            "Class average: average-goes-here. Your grade: grade-goes-here. You failed the course."
+
+        - Replace <average-goes-here> with the average of total scores 
+
+        - Replace <grade-goes-here> with the student's grade
+
+        - Use "getAverage" to get the average score and getGrade to get the student's grade
