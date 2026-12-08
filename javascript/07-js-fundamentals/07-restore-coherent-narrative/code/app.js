@@ -50,6 +50,8 @@ function compactFragments(fragments) {
   return cleanedFragments;
 }
 
+const compactedShuffledFragments = compactFragments(shuffledFragments);
+
 function sortFragments(cleanedFragments) {
   const sortedFragments = [...cleanedFragments];
 
@@ -67,8 +69,6 @@ function sortFragments(cleanedFragments) {
 
   return sortedFragments;
 }
-
-const compactedShuffledFragments = compactFragments(shuffledFragments);
 
 // Test Case
 let result = sortFragments(compactedShuffledFragments);
