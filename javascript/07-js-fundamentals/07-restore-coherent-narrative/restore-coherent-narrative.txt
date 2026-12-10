@@ -5,3 +5,62 @@ Restore A Coherent Narrative From An Array Of Story Fragments
 
 
 - User Stories:
+    - You should not change the pre-filled "shuffledFragments" array
+
+    - You should create a function named "compactFragments" that 
+        - Takes an array of fragments
+            - Returns a new array with all undefined elements removed
+        
+        - If the function removes any undefined elements
+            - It should log a message to the console
+            - The message should start with the prefix [COMPACTED]
+
+    - You should declare a variable named "compactedShuffledFragments"
+        - Assign it the result of calling "compactFragments" with the "shuffledFragments" array
+
+    - You should create a function named "sortFragments" that 
+        - Takes an array of fragments without undefined elements
+            - Returns a new array sorted by the "id" property in ascending order
+            - Keeping fragments that share the same "id" in their original order
+            
+        - You should not use JavaScript's built-in "sort" method
+
+    - You should declare a variable named "sortedFragments"
+        - Assign it the result of calling "sortFragments" with the "compactedShuffledFragments" array
+
+    - You should create a function named "dedupeFragments" that 
+        - Takes a sorted array of fragments
+            - Returns a new array with duplicates removed
+            - Keeping only the first occurrence
+        
+        - You should define duplicates as two or more fragments sharing the same id
+        
+        - For each id that is deduplicated, the function should log a message to the console
+            - The message should start with the prefix [DEDUPED]
+
+    - You should declare a variable named "dedupedFragments" 
+        - Assign it the result of calling "dedupeFragments" with the "sortedFragments" array
+
+    - You should create a function named "fillMissingFragments" that 
+        - Takes a sorted array of fragments
+            - Returns a new array with missing fragments filled with placeholder objects
+            
+        - You should define missing fragments as gaps in the sequence between the lowest and highest id
+            - The placeholder objects should have the format { id: missingId, text: "[...]" }
+        
+        - For each placeholder added, the function should log a message to the console
+            - The message should start with the prefix [FILLED]
+
+    - You should declare a variable named "filledFragments" 
+        - Assign it the result of calling "fillMissingFragments" with the "dedupedFragments" array
+
+
+    - You should create a function named "assembleStory" that 
+        - Takes a sorted array of fragments 
+            - Returns a single string containing all fragment texts, separated by newlines
+
+    - You should use "assembleStory" with your "filledFragments" 
+        - To display the complete story in the console
+
+    - Your functions "compactFragments", "sortFragments", "dedupeFragments", "fillMissingFragments" &
+        - "assembleStory" should not mutate the array that they are called with

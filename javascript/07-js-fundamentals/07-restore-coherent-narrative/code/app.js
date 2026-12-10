@@ -70,6 +70,59 @@ function sortFragments(cleanedFragments) {
   return sortedFragments;
 }
 
-// Test Case
-let result = sortFragments(compactedShuffledFragments);
-console.log(result);
+const sortedFragments = sortFragments(compactedShuffledFragments);
+
+function dedupeFragments(sortedFragments) {
+  const noDupesFragments = [];
+
+  for (const fragment of sortedFragments) {
+    const previousElement = noDupesFragments[noDupesFragments.length - 1];
+
+    if (previousElement && previousElement.id === fragment.id) {
+      console.log("[DEDUPED]");
+    } else {
+      noDupesFragments.push(fragment);
+    }
+  }
+
+  return noDupesFragments;
+}
+
+const dedupedFragments = dedupeFragments(sortedFragments);
+
+function fillMissingFragments(dedupedFragments) {
+  if (dedupeFragments.length === 0) {
+    return [];
+  }
+
+  const filledFragments = [];
+  let fragmentIndex = 0;
+
+  const firstId = dedupedFragments[0].id;
+  const lastId = dedupedFragments[dedupedFragments.length - 1].id;
+
+  for (let id = firstId; id <= lastId; id++) {
+    if (dedupedFragments[fragmentIndex]?.id === id) {
+      filledFragments.push(dedupedFragments[fragmentIndex]);
+      fragmentIndex++;
+    } else {
+      filledFragments.push({ id, text: "[...]" });
+      console.log("[FILLED]");
+    }
+  }
+
+  return filledFragments;
+}
+
+const filledFragments = fillMissingFragments(dedupedFragments);
+
+function assembleStory(filledFragments) {
+  const assembledText = [];
+  for (let i = 0; i < filledFragments.length; i++) {
+    assembledText.push(filledFragments[i].text);
+  }
+
+  return assembledText.join("\n");
+}
+
+console.log(assembleStory(filledFragments));
