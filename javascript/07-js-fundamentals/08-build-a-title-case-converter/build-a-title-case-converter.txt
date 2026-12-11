@@ -1,0 +1,14 @@
+Build A Title Case Converter
+----------------------------
+- In this lab
+    - You will create a function that converts a string to title case
+
+
+- User Stories:
+    - You should have a "titleCase" function that
+        - Takes a string as an argument
+
+    - The titleCase function should return a string 
+        - With the first letter of each word capitalized
+        - The rest of the word in lower case
+
