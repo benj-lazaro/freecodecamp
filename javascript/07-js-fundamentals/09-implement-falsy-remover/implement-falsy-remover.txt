@@ -1,0 +1,14 @@
+Implement A Falsy Remover
+-------------------------
+- In this lab
+    - You will create a function that removes all falsy values from an array
+
+
+- User Stories:
+    - You should have a "bouncer" function that 
+        - Takes an array as argument
+
+    - The "bouncer" function should return a new array that 
+        - Contains the same elements as the array passed in as argument with the falsy elements removed
+
+    - The "bouncer" function should not change the array passed in as an argument
