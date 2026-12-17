@@ -1,0 +1,13 @@
+Implement A Unique Sort Union
+-----------------------------
+- Fulfill the user stories below
+
+
+- User Stories:
+    - You should have a function named "uniteUnique"
+
+    - The "uniteUnique" function should accept two or more arrays as arguments
+
+    - The function should return a new array that 
+        - Contains unique values from the argument arrays
+        - In the order they are first found in the arguments
