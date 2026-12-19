@@ -1,0 +1,13 @@
+Design A Sum All Numbers Algorithm
+----------------------------------
+- In this lab
+    - You will need to design a sum all numbers algorithm
+
+
+- User Stories:
+    - You should have a function named "sumAll" that
+        - Accepts an array of two numbers
+
+    - The function "sumAll([n, m])" should return
+        - The sum of n and m plus the sum of all the numbers between them
+        - The lowest number will not always come first
