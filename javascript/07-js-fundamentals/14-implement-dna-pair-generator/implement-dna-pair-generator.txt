@@ -1,0 +1,23 @@
+Implement A DNA Pair Generator
+------------------------------
+- In this lab
+    - You will write a function to match the missing base pairs for the provided DNA strand
+    - For each character in the provided string, find the base pair character
+
+
+- User Stories:
+    - You should have a pairElement "function" that 
+        - Takes a string of any length as an argument
+
+    - The pairElement function should return a 2d array
+        - Where each inner array has two strings inside
+        - The first string is one base from the input, and 
+        - The second string the paired base
+
+    - When given A, the function should pair it with T
+
+    - When given T, the function should pair it with A
+
+    - When given C, the function should pair it with G
+
+    - When given G, the function should pair it with C
