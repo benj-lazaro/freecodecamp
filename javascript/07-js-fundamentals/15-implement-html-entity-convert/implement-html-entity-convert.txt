@@ -1,0 +1,17 @@
+Implement An HTML Entity Converter
+----------------------------------
+- This lab is about 
+    - Converting special characters in a string w/ their corresponding HTML entities
+
+
+- User Stories:
+    - You should have a "convertHTML" function that 
+        - Accepts a string as an argument
+
+    - The "convertHTML" function 
+        - Should return a new string 
+
+        - By converting special characters in the argument string 
+            - To their corresponding HTML entities
+
+    
