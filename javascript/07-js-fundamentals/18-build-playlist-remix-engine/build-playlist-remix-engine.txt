@@ -1,0 +1,63 @@
+Build A Playlist Remix Engine
+-----------------------------
+- In this lab
+    - You will build a program that creates a single remix playlist
+        - From multiple playlists submitted by listeners
+
+
+- User Stories
+    - You should create a function named "flattenPlaylists" that
+        - Accepts an array of playlists where each playlist is an array of objects
+            - With the following properties: trackId, artist, title, votes, bpm
+            
+        - If the input is not an array
+            - "flattenPlaylists" should return an empty array
+
+    - "flattenPlaylists" should return a flat array of track objects
+        - Where each object includes all the original track properties 
+            - Plus a "source" property set to an array with 
+            - The playlist index and the track index indicating where the track originated
+
+    - You should create a function named "scoreTracks" that
+        - Accepts an array of track objects as returned by "flattenPlaylists" 
+            - (Each with trackId, artist, title, votes, bpm, and source properties)
+            
+        - Returns a new array of track objects
+            - Each with a "score" property added using the formula: 
+            
+                votes * 10 - Math.abs(bpm - 120)
+
+    - You should create a function named "dedupeTracks" that
+        - Accepts an array of track objects as returned by "scoreTracks" 
+        - Returns a new array with duplicate trackId entries removed
+            - Keeping only the first occurrence of each
+
+    - You should create a function named "enforceArtistQuota" that 
+        - Accepts an array of track objects as returned by "dedupeTracks" and 
+            - A number representing the maximum allowed occurrences per artist
+            
+        - The function should return a new array where 
+            - No artist appears more times than the given number, keeping the earliest occurrence
+
+    - You should create a function named "buildSchedule" that
+        - Accepts an array of track objects as returned by "enforceArtistQuota"
+
+        - Returns a new array of { slot, trackId } objects
+            - Where slot is a 1-based index representing each track's position in the broadcast order
+
+    - You should create a function named "remixPlaylist" that
+        - Accepts an array of playlists and the maximum number of allowed occurrences per artist
+
+        - The function should return the final broadcast schedule
+            - As an array of { slot, trackId } objects
+            - By calling the following function in order:
+                - "flattenPlaylists"
+                - "scoreTracks"
+                - "dedupeTracks"
+                - "enforceArtistQuota"
+                - "buildSchedule"
+
+
+- PERSONAL NOTE:
+    - According to the support forum
+    - This exercise contains a bug
